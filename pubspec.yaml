@@ -1,0 +1,36 @@
+name: spendly
+description: Spendly - Personal Finance Tracker for monthly salary allocation and expense tracking.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  provider: ^6.1.2
+  intl: ^0.19.0
+  fl_chart: ^0.69.0
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  image: ^4.3.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/spendly_icon.png"
+  adaptive_icon_foreground: "assets/images/spendly_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets: 
+  - assets/images/spendly_icon.png
